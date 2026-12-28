@@ -41,9 +41,9 @@
       "last_lookup": "2026-12-28",
       "lookup_page_count": 400,
       "microblog_page_count": 367,
-      "page_count": 367,
-      "page_source": "Micro.blog",
-      "page_status": "conflict",
+      "page_count": 384,
+      "page_source": "https://www.hachettebookgroup.com/titles/elin-hilderbrand/the-five-star-weekend/9780316258777/",
+      "page_status": "verified",
       "source_isbn": "9780316258777",
       "title": "The Five-Star Weekend"
     },
@@ -101,8 +101,8 @@
       "lookup_page_count": 159,
       "microblog_page_count": 176,
       "page_count": 176,
-      "page_source": "Micro.blog",
-      "page_status": "conflict",
+      "page_source": "https://www.penguinrandomhouse.com/books/24963/what-we-talk-about-when-we-talk-about-love-by-raymond-carver/9780679723059/",
+      "page_status": "verified",
       "source_isbn": "9780679723059",
       "title": "What We Talk About When We Talk About Love"
     },
@@ -115,8 +115,8 @@
       "lookup_page_count": 251,
       "microblog_page_count": 272,
       "page_count": 272,
-      "page_source": "Micro.blog",
-      "page_status": "conflict",
+      "page_source": "https://www.penguinrandomhouse.com/books/24967/will-you-please-be-quiet-please-by-raymond-carver/9780679735694/",
+      "page_status": "verified",
       "source_isbn": "0679735690",
       "title": "will you please be quiet please"
     },
@@ -142,8 +142,8 @@
       "lookup_page_count": 288,
       "microblog_page_count": 304,
       "page_count": 304,
-      "page_source": "Micro.blog",
-      "page_status": "conflict",
+      "page_source": "https://www.simonandschuster.ca/books/The-Glass-Castle/Jeannette-Walls/9780743247542",
+      "page_status": "verified",
       "source_isbn": "9780743247542",
       "title": "The Glass Castle"
     },
@@ -258,8 +258,8 @@
       "lookup_page_count": 235,
       "microblog_page_count": 240,
       "page_count": 240,
-      "page_source": "Micro.blog",
-      "page_status": "conflict",
+      "page_source": "https://www.abramsbooks.com/product/true-grit_9781590204597/",
+      "page_status": "verified",
       "source_isbn": "9781590204597",
       "title": "True Grit A Novel"
     }
