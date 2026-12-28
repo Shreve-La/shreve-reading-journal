@@ -1,37 +1,40 @@
 # Reading journal metadata architecture
 
-Status: local implementation prepared; remote repository, GitHub Actions/Pages deployment and Micro.blog integration have not been configured yet. Existing `main` is the deployed bookshelf source. This work is on `metadata-architecture`.
+Deployed on GitHub Pages at https://shreve-la.github.io/shreve-reading-journal/. The Micro.blog test page is connected; production promotion follows the maintenance checkpoint in README.md.
 
-## Design
+## Data contract
 
-- Micro.blog/Epilogue remains the authoritative finished shelf and calendar. The first adapter reads the already-public production page, so no account token is needed. It parses the official calendar JSON, cover gallery and annual year groups. The official authenticated Books API can replace this adapter if needed, without changing the archive or renderer.
-- `data/reading-history.json`: permanent read-event records, keyed by calendar ID, retaining ISO finish date and normalized edition ISBN. The annual shortcode can recover year membership if exact dates have already expired.
-- `data/book-metadata.json`: one record per normalized ISBN; title, author, cover, cover color, page count and provenance. A changed cover is re-sampled; a changed ISBN resolves a different edition.
-- `data/corrections.json`: eight researched, exact-ISBN page counts with sources, including the corrected Persian Fire print edition (448 pages rather than the stale five pages). These are data, not renderer exceptions.
-- `web/reading-data.json`: versioned, public manifest, limited to the finished gallery. Includes a last successful synchronization date.
-- `web/reading-journal.js` and CSS: independent presentation assets. Browser makes one manifest request, uses cached manifest if available, and merges live calendar/annual data so new titles can appear before the next synchronization. With no manifest available, visible covers remain and totals can be partial.
-- An exact-edition Open Library lookup is attempted for new or unresolved ISBNs; retries are rate-limited and cached for 30 days. A collision in plausible page counts is labelled conflict rather than silently overriding a prior verified count. For covers without Micro.blog metadata, Pillow samples a 24x24 image. Network failure does not prevent preservation of existing data.
-- No secrets, database, paid API or user computer uptime required. Source availability is still a dependency: new completed books must reach the public blog before synchronization can see them. If public markup changes, the parser fails on missing calendar/gallery and keeps the last archive; update the adapter or use the official Books API.
-- Previously public reading records remain in Git history; current manifest omits books removed from the finished shelf. No unpublished or in-progress titles included. Completion-date corrections use Micro.blog's record ID. Annual fallback is never assigned a fabricated exact date.
+- Micro.blog/Epilogue is authoritative for finished shelf membership, completion dates, edition ISBN, title, author, cover and links. The sync adapter reads the already-public production page, including the official calendar JSON, finished cover gallery and annual groups. It needs no Micro.blog token.
+- data/reading-history.json is a persistent archive of read events keyed by calendar ID. It retains exact ISO dates when available, normalizes ISBN-10 to ISBN-13 and can recover year membership from annual lists without fabricating dates. Historic records survive rolling calendar expiry; records for books removed from the finished shelf are omitted from the published manifest.
+- data/book-metadata.json is an edition cache keyed by ISBN-13. It stores page counts, sources, status and colors. A changed ISBN is a different edition. A changed cover can trigger resampling.
+- data/corrections.json contains researched exact-ISBN page counts and their source URLs. A verified publisher-reported count in this file takes precedence. These are data records, not hard-coded renderer cases. Persian Fire is 448 pages, and all five discrepancies researched on December 28 are recorded here (including The Five-Star Weekend at 384 pages).
+- For new or unresolved editions, the sync attempts an exact ISBN lookup in Open Library; it never substitutes a work-level or different-edition count. Plausible Micro.blog counts take precedence when an unverified lookup disagrees, with a conflict flag for review. Counts below 16 are treated as suspicious unless independently verified. Network attempts are rate-limited; the lookup cache is refreshed after 30 days when applicable.
+- Cover colors prefer Micro.blog metadata, then cached/sample-derived colors (Pillow, 24x24 RGBA). A deterministic palette is the final renderer fallback.
+- web/reading-data.json publishes schema version 1, last_successful_sync, dated records and current edition cache. It contains only finished gallery entries. Previously public reading records may remain in Git history.
+- The renderer uses a cached manifest if available and merges it with live calendar/annual data. The current year is chosen from the browser clock. Keep the Micro.blog gallery shortcode intact; the original covers never get filtered. If JS or the manifest is unavailable, the original cover gallery survives; page totals may be incomplete and older exact dates unavailable to the renderer.
 
-## Local validation
+## Daily synchronization and deployment
 
-```sh
-python3 -m unittest discover -s tests
-node tests/test_renderer.cjs
-```
+GitHub Settings → Pages uses GitHub Actions. The Synchronize reading journal workflow runs at 09:17 UTC daily, on relevant pushes to main, or via manual dispatch. It runs Python and Node regression checks before fetching data and publishing Pages. It stores last_successful_sync in the manifest and preserves previous files if fetching/parsing the source fails. The standard Linux runner and Pages hosting are free for the public repository. GitHub may disable inactive public scheduled workflows after 60 days; monitor freshness and re-enable if needed. A change to public Micro.blog markup could require adapter maintenance or migration to the official authenticated Books API.
 
-All eight Python tests and renderer regression checks passed against the frozen December 28, 2026 snapshot (21 books, 15 in 2026 and six in 2025). 2026: 5,673 pages; 2025: 2,208 pages. The 2025 ribbon occupies about 38.9% of the 2026 width. Source URLs for seven missing page counts and the paperback Persian Fire are in corrections.json. Other counts are reported by Micro.blog until independently resolved.
+The workflow uses Node 24-compatible checkout v7, setup-python v7, upload-pages-artifact v5 and deploy-pages v5, verified in run 52412282666. Do not add paid runners or external services without an explicit decision.
 
-Offline testing is intentional: the local shell cannot access the internet. The production fetch, Open Library lookups, Pages deployment, cross-origin manifest fetch, and real Micro.blog browser integration must still be tested once GitHub access is available.
+## Tests and baseline
 
-## GitHub setup (free)
+    python3 -m unittest discover -s tests
+    node tests/test_renderer.cjs
 
-1. Sign into GitHub and create public repository `shreve-reading-journal` with no generated README. Push the reviewed metadata architecture branch as the remote main branch (retain local prior production commit/branch).
-2. Repository Settings → Pages → Source: GitHub Actions. Standard Ubuntu runner and Pages are free for public repos.
-3. In Actions, run **Synchronize reading journal** manually. Confirm source parsing, archive commit, and Pages deployment succeed. Scheduled job runs daily at 09:17 UTC and can be triggered manually. Its successful daily date stamp is useful for freshness; public scheduled workflows can still be disabled after 60 days without activity, so monitor the last sync date.
-4. Visit the generated Pages URL and verify `reading-data.json`, `reading-journal.js` and CSS are served. Verify cross-origin manifest fetch in the Micro.blog test page.
-5. Run `python3 scripts/build_integration.py https://OWNER.github.io/shreve-reading-journal` to generate integration.md. Paste into the test page only. Verify current and historical years, counts, colors, keyboard access, full gallery, and fallback if manifest is unavailable.
-6. Replace production page only after visual acceptance. The original source remains in the original commit and backup.
+Tests use frozen December 28, 2026 fixtures, not a mutable live page. The original fixture totals were 5,673 pages (2026) and 2,208 (2025); the publisher-verified corrected baseline is 5,690 and 2,208 (15 and 6 books respectively), total 7,898. The deployed manifest after 885e069 contained 21 read records and zero conflicts. The 2025 ribbon is approximately 38.8% of the 2026 width. Never hard-code these year totals in production rendering.
 
-The sync workflow runs regression tests and fetches public data before replacing the public artifact. A failed or unexpectedly empty source prevents deployment. The current source adapter requires the public gallery and calendar to remain present in both test and production pages.
+## Deploying the Micro.blog page
+
+1. Generate integration markup with python3 scripts/build_integration.py https://shreve-la.github.io/shreve-reading-journal --output integration.md.
+2. Paste into the test page, update and publish. Verify current-year default, last-year selection, count, order, colors, titles, bar proportion, complete gallery and responsive layout. Confirm that Undated appears only when entries lack a known year. Verify the external JS/CSS and manifest links.
+3. Replace production only after test acceptance, preserving the finishedreading gallery, calendar and annual bookgoals groups. The current year is calculated dynamically through 2100's annual fallback horizon; the archive itself has no year cap.
+4. Run a fresh manual sync against production after promotion; confirm 21 known historical records remain, then verify the page. New editions and future years should be included automatically.
+
+GitHub Pages/CDN and browser caching can briefly serve an older manifest after deployment. Check the published JSON and its last_successful_sync before assuming a sync failed. The browser caches the last successful manifest for fallback; it refreshes from the normal URL on page load. Do not hard-code a per-deployment revision in Micro.blog or make manually calculated totals authoritative.
+
+## Rollback
+
+Git history retains the former inline implementation in 0968faf; the old page files are retained as rollback material. Revert a problematic renderer or workflow commit in GitHub; rerun the sync. If the integration itself fails, the original Micro.blog page markup can be republished while repairs are made. Do not overwrite historical archive files with a stale local copy. Pull remote main into the existing local metadata-architecture branch with a fast-forward-only merge before local development.
