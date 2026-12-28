@@ -565,8 +565,41 @@
     const hash=s=>{let h=0;for(const c of String(s))h=(Math.imul(31,h)+c.charCodeAt(0))>>>0;return h};
     const valid=c=>/^#[0-9a-f]{6}$/i.test(c||'');
     function paint(spine,color,source){if(!valid(color))return;const rgb=[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)/255);const L=rgb.map(v=>v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);spine.style.setProperty('--book-color',color);spine.style.setProperty('--ink',L>.179?'#000000':'#ffffff');spine.dataset.colorSource=source;}
-    function sample(url){return new Promise(resolve=>{if(!url){resolve(null);return}const img=new Image();img.crossOrigin='anonymous';let done=false;const finish=v=>{if(!done){done=true;resolve(v)}};const timer=setTimeout(()=>finish(null),4500);img.onerror=()=>{clearTimeout(timer);finish(null)};img.onload=()=>{clearTimeout(timer);try{const c=document.createElement('canvas');c.width=c.height=24;const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(img,0,0,24,24);const pixels=ctx.getImageData(0,0,24,24).data,bins=new Map();for(let p=0;p<pixels.length;p+=4){if(pixels[p+3]<230)continue;const r=pixels[p],g=pixels[p+1],b=pixels[p+2];const k=[r,g,b].map(v=>Math.floor(v/32)).join(',');const entry=bins.get(k)||[0,0,0,0];entry[0]++;entry[1]+=r;entry[2]+=g;entry[3]+=b;bins.set(k,entry)}const best=[...bins.values()].sort((a,b)=>b[0]-a[0])[0];finish(best?'#'+best.slice(1).map(v=>Math.round(v/best[0]).toString(16).padStart(2,'0')).join(''):null)}catch(e){finish(null)}};img.src=url})}
-    async function refine(spine,book,cover){const key='rj-color-v1:'+book.isbn+':'+cover;try{const cached=localStorage.getItem(key);if(valid(cached)){paint(spine,cached,'cached');return}}catch(e){}let direct='';try{const u=new URL(book.cover_url,location.href);if(u.origin===location.origin)direct=u.href}catch(e){}const color=await sample(direct||cover);if(valid(color)){paint(spine,color,'cover');try{localStorage.setItem(key,color)}catch(e){}}}
+    function sample(url){return new Promise(resolve=>{if(!url){resolve(null);return}const img=new Image();img.crossOrigin='anonymous';img.referrerPolicy='no-referrer';let done=false;const finish=v=>{if(!done){done=true;resolve(v)}};const timer=setTimeout(()=>finish(null),4500);img.onerror=()=>{clearTimeout(timer);finish(null)};img.onload=()=>{clearTimeout(timer);try{const c=document.createElement('canvas');c.width=c.height=24;const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(img,0,0,24,24);const pixels=ctx.getImageData(0,0,24,24).data,bins=new Map();for(let p=0;p<pixels.length;p+=4){if(pixels[p+3]<230)continue;const r=pixels[p],g=pixels[p+1],b=pixels[p+2];const k=[r,g,b].map(v=>Math.floor(v/32)).join(',');const entry=bins.get(k)||[0,0,0,0];entry[0]++;entry[1]+=r;entry[2]+=g;entry[3]+=b;bins.set(k,entry)}const best=[...bins.values()].sort((a,b)=>b[0]-a[0])[0];finish(best?'#'+best.slice(1).map(v=>Math.round(v/best[0]).toString(16).padStart(2,'0')).join(''):null)}catch(e){finish(null)}};img.src=url})}
+    // Cover samples extracted from the exact gallery editions on 2026-12-28.
+    // Keys use the original image URL so a changed cover is sampled afresh.
+    const coverSamples = new Map([
+      ['https://images.isbndb.com/covers/16070773482300.jpg', '#eef1f4'],
+      ['https://books.google.com/books/content?id=V8kznwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api', '#ebf1f7'],
+      ['https://books.google.com/books/content?id=vy3rzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api', '#cecab8'],
+      ['https://books.google.com/books/content?id=vcm3DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api', '#3a90ae'],
+      ['https://books.google.com/books/content?id=Q_cIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api', '#d4b4a9']
+    ]);
+    function originalCover(cover) {
+      if (!cover) return '';
+      try {
+        const url = new URL(cover, location.href);
+        const encoded = url.hostname === 'cdn.micro.blog' && url.pathname.match(/^\/photos\/[^/]+\/(.+)$/);
+        const original = encoded ? new URL(decodeURIComponent(encoded[1])) : url;
+        return ['http:', 'https:'].includes(original.protocol) ? original.href : '';
+      } catch (_) { return ''; }
+    }
+    async function refine(spine, book, cover) {
+      const original = originalCover(cover);
+      const preserved = coverSamples.get(original);
+      if (valid(preserved)) { paint(spine, preserved, 'sampled-cover'); return; }
+      const key = 'rj-color-v2:' + book.isbn + ':' + cover;
+      try { const cached = localStorage.getItem(key); if (valid(cached)) { paint(spine, cached, 'cached'); return; } } catch (_) {}
+      // Different hosts have different CORS policies. Never try an undefined URL.
+      const candidates = [...new Set([original, originalCover(book.cover_url), cover].filter(Boolean))];
+      for (const url of candidates) {
+        const color = await sample(url);
+        if (!valid(color)) continue;
+        paint(spine, color, 'cover');
+        try { localStorage.setItem(key, color); } catch (_) {}
+        return;
+      }
+    }
     years.forEach(year=>{const o=document.createElement('option');o.value=year;o.textContent=year==='undated'?'Undated':year;chooser.append(o)});chooser.value=String(current);
     function titleCase(value){
       const small=new Set(['a','an','the','and','but','or','nor','for','so','yet','as','at','by','in','of','on','to','up','via']);

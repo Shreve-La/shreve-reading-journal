@@ -23,3 +23,8 @@ Edit page.template.md, then run `python3 build.py`. Paste all of books-i-read.md
 - No measured title overflow on the current test shelf. Exceptional long titles shrink and may be ellipsized; full accessible title remains.
 - Annual template rendered 76 groups; 2025 and 2026 contained 4 and 15 book images respectively. Future years are not selectable until populated.
 - Test page and live page both verified; no console errors observed on test.
+
+## Cover color maintenance (2026-12-28)
+A second live review showed 5 fallback-colored spines: The Five-Star Weekend, The Glass Castle, Demon Copperhead, Remain in Love, and Becoming Trader Joe. The Micro.blog CDN could not be sampled through canvas because of cross-origin image restrictions; Google Books direct URLs also failed. The current exact editions have now been sampled and preserved in coverSamples, keyed by original cover URL. The Five-Star Weekend succeeded via browser canvas against the direct ISBNdb URL; the four Google Books covers were pixel-sampled from downloaded images (24x24, RGB quantization, largest bin). Existing Micro.blog metadata remains preferred. Changed or new covers fall back to browser sampling of the original URL and CDN; if both hosts block sampling, the deterministic palette remains the last resort. No broken undefined cover URL is requested for undated books.
+
+Verified on production: 15 + 4 + 2 spines, none using the generic fallback palette. Verified on the test page with a temporary all-matched fixture that the Undated option disappears when there are no unmatched books; restored genuine test and production data afterwards.
