@@ -6,5 +6,10 @@
   "9780141983752": {"page_count": 1344, "source": "https://www.penguin.co.uk/books/295668/capitalism-by-beckert-sven/9780141983752"},
   "9780349117171": {"page_count": 448, "source": "https://www.hodgesfiggis.ie/book/persian-fire/tom-holland/9780349117171", "note": "Corrected print ISBN; Micro.blog retained obsolete five-page audiobook value."},
   "9781250386335": {"page_count": 304, "source": "https://academic.macmillan.com/academictrade/9781250386335/monkandrobot/"},
-  "9780063252011": {"page_count": 560, "source": "https://books.google.com/books/about/Demon_Copperhead_Intl.html?id=vy3rzgEACAAJ"}
+  "9780063252011": {"page_count": 560, "source": "https://books.google.com/books/about/Demon_Copperhead_Intl.html?id=vy3rzgEACAAJ"},
+  "9780316258777": {"page_count": 384, "source": "https://www.hachettebookgroup.com/titles/elin-hilderbrand/the-five-star-weekend/9780316258777/", "note": "Publisher hardcover count; library catalogues report 367 numbered pages."},
+  "9780679723059": {"page_count": 176, "source": "https://www.penguinrandomhouse.com/books/24963/what-we-talk-about-when-we-talk-about-love-by-raymond-carver/9780679723059/"},
+  "9780679735694": {"page_count": 272, "source": "https://www.penguinrandomhouse.com/books/24967/will-you-please-be-quiet-please-by-raymond-carver/9780679735694/"},
+  "9780743247542": {"page_count": 304, "source": "https://www.simonandschuster.ca/books/The-Glass-Castle/Jeannette-Walls/9780743247542"},
+  "9781590204597": {"page_count": 240, "source": "https://www.abramsbooks.com/product/true-grit_9781590204597/"}
 }
