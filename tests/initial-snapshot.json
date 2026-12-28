@@ -1,0 +1,343 @@
+{
+  "annual": {},
+  "calendar": [
+    {
+      "author": "Elin Hilderbrand",
+      "background_color": "",
+      "cover_url": "https://images.isbndb.com/covers/16070773482300.jpg",
+      "finished_date": "2026-12-28",
+      "id": 38490324,
+      "isbn": "9780316258777",
+      "page_count": 367,
+      "title": "The Five-Star Weekend"
+    },
+    {
+      "author": "James Baldwin",
+      "background_color": "#bbbbc4",
+      "cover_url": "https://covers.openlibrary.org/b/id/97232-L.jpg",
+      "finished_date": "2026-12-23",
+      "id": 38416944,
+      "isbn": "9780140182750",
+      "page_count": 0,
+      "title": "The Fire Next Time (Twentieth Century Classics)"
+    },
+    {
+      "author": "Lydia Millet",
+      "background_color": "#b34e54",
+      "cover_url": "https://images.isbndb.com/covers/5754693482328.jpg",
+      "finished_date": "2026-11-16",
+      "id": 37993097,
+      "isbn": "9780393867381",
+      "page_count": 0,
+      "title": "A Children's Bible: A Novel"
+    },
+    {
+      "author": "Terry Fallis",
+      "background_color": "#948978",
+      "cover_url": "https://images.isbndb.com/covers/14060913482462.jpg",
+      "finished_date": "2026-10-27",
+      "id": 37941510,
+      "isbn": "9780771047589",
+      "page_count": 314,
+      "title": "The best laid plans"
+    },
+    {
+      "author": "Colson Whitehead",
+      "background_color": "#fcd307",
+      "cover_url": "https://images.isbndb.com/covers/6789753482325.jpg",
+      "finished_date": "2026-10-16",
+      "id": 37913815,
+      "isbn": "9780385545150",
+      "page_count": 0,
+      "title": "Crook manifesto: a novel"
+    },
+    {
+      "author": "Colson Whitehead",
+      "background_color": "#dc1505",
+      "cover_url": "https://images.isbndb.com/covers/2582723482311.jpg",
+      "finished_date": "2026-10-02",
+      "id": 37869760,
+      "isbn": "9780345804341",
+      "page_count": 0,
+      "title": "The nickel boys: a novel"
+    },
+    {
+      "author": "Sven Beckert",
+      "background_color": "#a46443",
+      "cover_url": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1741848284i/224551667.jpg",
+      "finished_date": "2026-07-26",
+      "id": 19110048,
+      "isbn": "9780141983752",
+      "page_count": 0,
+      "title": "Capitalism: A Global History"
+    },
+    {
+      "author": "Ed Park",
+      "background_color": "#6992c4",
+      "cover_url": "https://www.shreve.ca/uploads/2026/220998994.jpg",
+      "finished_date": "2026-07-26",
+      "id": 19092195,
+      "isbn": "9780812998993",
+      "page_count": 224,
+      "title": "An Oral History of Atlantis: Stories"
+    },
+    {
+      "author": "Tom Holland",
+      "background_color": "#27958e",
+      "cover_url": "https://images.isbndb.com/covers/11208113482688.jpg",
+      "finished_date": "2026-07-26",
+      "id": 37615541,
+      "isbn": "9780349117171",
+      "page_count": 5,
+      "title": "Persian Fire"
+    },
+    {
+      "author": "Lydia Millet",
+      "background_color": "#aacca6",
+      "cover_url": "https://images.isbndb.com/covers/11428493482659.jpg",
+      "finished_date": "2026-05-20",
+      "id": 10624609,
+      "isbn": "9781324074410",
+      "page_count": 256,
+      "title": "Atavists Stories"
+    },
+    {
+      "author": "Charles Portis",
+      "background_color": "#f4efd1",
+      "cover_url": "https://images.isbndb.com/covers/4580313482754.jpg",
+      "finished_date": "2026-04-28",
+      "id": 228099,
+      "isbn": "9781590204597",
+      "page_count": 240,
+      "title": "True Grit A Novel"
+    },
+    {
+      "author": "Ron Chernow",
+      "background_color": "#506b56",
+      "cover_url": "https://images.isbndb.com/covers/13141103482686.jpg",
+      "finished_date": "2026-04-07",
+      "id": 226905,
+      "isbn": "1400077303",
+      "page_count": 832,
+      "title": "Titan"
+    },
+    {
+      "author": "Raymond Carver",
+      "background_color": "#318c60",
+      "cover_url": "https://www.shreve.ca/uploads/2026/32451779.jpg",
+      "finished_date": "2026-01-20",
+      "id": 219301,
+      "isbn": "9780679723059",
+      "page_count": 176,
+      "title": "What We Talk About When We Talk About Love"
+    },
+    {
+      "author": "Becky Chambers",
+      "background_color": "#e2a18b",
+      "cover_url": "https://books.google.com/books/content?id=8h8ZEQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "finished_date": "2026-01-06",
+      "id": 218304,
+      "isbn": "9781250386335",
+      "page_count": 0,
+      "title": "Monk and Robot"
+    },
+    {
+      "author": "Raymond Carver",
+      "background_color": "#343946",
+      "cover_url": "https://images.isbndb.com/covers/27773033482429.jpg",
+      "finished_date": "2026-01-06",
+      "id": 218303,
+      "isbn": "0679735690",
+      "page_count": 272,
+      "title": "will you please be quiet please"
+    },
+    {
+      "author": "Jeannette Walls",
+      "background_color": "",
+      "cover_url": "https://books.google.com/books/content?id=V8kznwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "finished_date": "2025-11-19",
+      "id": 218311,
+      "isbn": "9780743247542",
+      "page_count": 304,
+      "title": "The Glass Castle"
+    },
+    {
+      "author": "John Fugelsang",
+      "background_color": "#ba0523",
+      "cover_url": "https://images.isbndb.com/covers/3752203482712.jpg",
+      "finished_date": "2025-09-30",
+      "id": 3699171,
+      "isbn": "9781472161468",
+      "page_count": 304,
+      "title": "Separation of Church and Hate"
+    },
+    {
+      "author": "Barbara Kingsolver",
+      "background_color": "",
+      "cover_url": "https://books.google.com/books/content?id=vy3rzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "finished_date": "2025-08-20",
+      "id": 218309,
+      "isbn": "9780063252011",
+      "page_count": 0,
+      "title": "Demon Copperhead"
+    },
+    {
+      "author": "Chris Frantz",
+      "background_color": "#e8483d",
+      "cover_url": "https://books.google.com/books/content?id=vcm3DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "finished_date": "2025-03-02",
+      "id": 182958,
+      "isbn": "9781250209238",
+      "page_count": 320,
+      "title": "Remain in Love"
+    },
+    {
+      "author": "Joe Coulombe",
+      "background_color": "#c8646b",
+      "cover_url": "https://books.google.com/books/content?id=Q_cIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "finished_date": "2025-03-02",
+      "id": 182892,
+      "isbn": "9781400225415",
+      "page_count": 272,
+      "title": "Becoming Trader Joe"
+    },
+    {
+      "author": "Sally Rooney",
+      "background_color": "#0434de",
+      "cover_url": "https://books.google.com/books/content?id=adr3EAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "finished_date": "2025-01-15",
+      "id": 184089,
+      "isbn": "9780735281837",
+      "page_count": 448,
+      "title": "Intermezzo"
+    }
+  ],
+  "gallery": [
+    {
+      "author": "Elin Hilderbrand",
+      "cover": "https://images.isbndb.com/covers/16070773482300.jpg",
+      "isbn": "9780316258777",
+      "title": "The Five-Star Weekend"
+    },
+    {
+      "author": "James Baldwin",
+      "cover": "https://covers.openlibrary.org/b/id/97232-L.jpg",
+      "isbn": "9780140182750",
+      "title": "The Fire Next Time (Twentieth Century Classics)"
+    },
+    {
+      "author": "Lydia Millet",
+      "cover": "https://images.isbndb.com/covers/5754693482328.jpg",
+      "isbn": "9780393867381",
+      "title": "A Children's Bible: A Novel"
+    },
+    {
+      "author": "Terry Fallis",
+      "cover": "https://images.isbndb.com/covers/14060913482462.jpg",
+      "isbn": "9780771047589",
+      "title": "The best laid plans"
+    },
+    {
+      "author": "Colson Whitehead",
+      "cover": "https://images.isbndb.com/covers/6789753482325.jpg",
+      "isbn": "9780385545150",
+      "title": "Crook manifesto: a novel"
+    },
+    {
+      "author": "Colson Whitehead",
+      "cover": "https://images.isbndb.com/covers/2582723482311.jpg",
+      "isbn": "9780345804341",
+      "title": "The nickel boys: a novel"
+    },
+    {
+      "author": "Sven Beckert",
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1741848284i/224551667.jpg",
+      "isbn": "9780141983752",
+      "title": "Capitalism: A Global History"
+    },
+    {
+      "author": "Ed Park",
+      "cover": "https://www.shreve.ca/uploads/2026/220998994.jpg",
+      "isbn": "9780812998993",
+      "title": "An Oral History of Atlantis: Stories"
+    },
+    {
+      "author": "Tom Holland",
+      "cover": "https://images.isbndb.com/covers/11208113482688.jpg",
+      "isbn": "9780349117171",
+      "title": "Persian Fire"
+    },
+    {
+      "author": "Lydia Millet",
+      "cover": "https://images.isbndb.com/covers/11428493482659.jpg",
+      "isbn": "9781324074410",
+      "title": "Atavists Stories"
+    },
+    {
+      "author": "Charles Portis",
+      "cover": "https://images.isbndb.com/covers/4580313482754.jpg",
+      "isbn": "9781590204597",
+      "title": "True Grit A Novel"
+    },
+    {
+      "author": "Ron Chernow",
+      "cover": "https://images.isbndb.com/covers/13141103482686.jpg",
+      "isbn": "1400077303",
+      "title": "Titan"
+    },
+    {
+      "author": "Raymond Carver",
+      "cover": "https://www.shreve.ca/uploads/2026/32451779.jpg",
+      "isbn": "9780679723059",
+      "title": "What We Talk About When We Talk About Love"
+    },
+    {
+      "author": "Becky Chambers",
+      "cover": "https://books.google.com/books/content?id=8h8ZEQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "isbn": "9781250386335",
+      "title": "Monk and Robot"
+    },
+    {
+      "author": "Raymond Carver",
+      "cover": "https://images.isbndb.com/covers/27773033482429.jpg",
+      "isbn": "0679735690",
+      "title": "will you please be quiet please"
+    },
+    {
+      "author": "Jeannette Walls",
+      "cover": "https://books.google.com/books/content?id=V8kznwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "isbn": "9780743247542",
+      "title": "The Glass Castle"
+    },
+    {
+      "author": "John Fugelsang",
+      "cover": "https://images.isbndb.com/covers/3752203482712.jpg",
+      "isbn": "9781472161468",
+      "title": "Separation of Church and Hate"
+    },
+    {
+      "author": "Barbara Kingsolver",
+      "cover": "https://books.google.com/books/content?id=vy3rzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "isbn": "9780063252011",
+      "title": "Demon Copperhead"
+    },
+    {
+      "author": "Chris Frantz",
+      "cover": "https://books.google.com/books/content?id=vcm3DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "isbn": "9781250209238",
+      "title": "Remain in Love"
+    },
+    {
+      "author": "Joe Coulombe",
+      "cover": "https://books.google.com/books/content?id=Q_cIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "isbn": "9781400225415",
+      "title": "Becoming Trader Joe"
+    },
+    {
+      "author": "Sally Rooney",
+      "cover": "https://books.google.com/books/content?id=adr3EAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "isbn": "9780735281837",
+      "title": "Intermezzo"
+    }
+  ]
+}

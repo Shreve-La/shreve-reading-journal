@@ -1,0 +1,35 @@
+#rj-journal[hidden],#rj-calendar[hidden]{display:none!important}
+#rj-journal{margin:1.5rem 0 2.25rem;color:inherit}
+#rj-journal .rj-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+#rj-journal .rj-year{display:flex;align-items:center;gap:.55rem}
+#rj-journal .rj-year label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#rj-journal select{font-family:Georgia,serif;font-size:1.45rem;color:inherit;background:transparent;border:0;padding:0 .4rem 0 0;font-weight:normal;max-width:100%}
+#rj-count{font-size:.88rem;opacity:.72;white-space:nowrap}
+#rj-journal .rj-shelves{display:flex;flex-wrap:wrap;align-items:flex-end;row-gap:14px;min-width:0}
+#rj-journal .rj-slot{height:276px;width:var(--w);box-sizing:border-box;display:flex;align-items:flex-end;position:relative;padding:0 1.5px 5px;flex-shrink:0}
+#rj-journal .rj-slot:after{content:"";position:absolute;bottom:0;left:0;right:0;height:5px;background:linear-gradient(#b9a78b,#8d785f);border-radius:.5px;pointer-events:none}
+#rj-journal .rj-spine{display:block;position:relative;width:100%;height:var(--h);box-sizing:border-box;background:var(--book-color);color:var(--ink)!important;border-radius:2px 3px 1px 1px;box-shadow:inset 3px 0 0 #00000015,inset -2px 0 0 #ffffff14,1px 0 1px #0000001a;text-decoration:none!important;outline-offset:2px;overflow:hidden;animation:rj-settle .38s both;animation-delay:var(--delay)}
+#rj-journal .rj-spine:before,#rj-journal .rj-spine:after{content:"";position:absolute;left:7px;right:7px;height:1px;background:currentColor;opacity:.37;pointer-events:none}
+#rj-journal .rj-spine:before{top:7px}#rj-journal .rj-spine:after{bottom:8px}
+#rj-journal .rj-title{position:absolute;top:15px;bottom:16px;left:50%;width:34px;transform:translateX(-50%);writing-mode:vertical-rl;text-orientation:mixed;direction:ltr;text-align:start;font:400 14px/16px Georgia,"Times New Roman",serif;overflow-wrap:anywhere;letter-spacing:.01em;display:block}
+#rj-journal .rj-author{font-size:11.5px;font-style:italic;white-space:nowrap;}
+#rj-journal .rj-spine:focus-visible,#rj-journal select:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#rj-journal .rj-empty{font-size:.95rem;opacity:.7;padding:.6rem 0 1rem}
+@keyframes rj-settle{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){#rj-journal .rj-spine{animation:none}}
+/* A proportional reading ribbon, with one segment per edition read. */
+#rj-pages[hidden]{display:none!important}
+#rj-pages{margin:0 0 2.25rem;color:inherit}
+#rj-pages h2{font:400 1.45rem/1.3 Georgia,"Times New Roman",serif;margin:0 0 1rem;color:inherit}
+#rj-page-years{display:grid;gap:1rem}
+#rj-pages .rj-page-heading{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;margin-bottom:.45rem;font-variant-numeric:tabular-nums}
+#rj-pages .rj-page-year{font:400 1.12rem/1.25 Georgia,"Times New Roman",serif}
+#rj-pages .rj-page-total{font-size:.88rem;white-space:nowrap}
+#rj-pages .rj-page-bar{height:24px;display:flex;align-items:stretch;border-radius:2px;min-width:0}
+#rj-pages .rj-page-segment{display:block;height:100%;min-width:0;background:var(--book-color);box-sizing:border-box;position:relative;box-shadow:inset -1px 0 0 #00000018;text-decoration:none!important}
+#rj-pages .rj-page-segment:first-child{border-radius:2px 0 0 2px}
+#rj-pages .rj-page-segment:last-child{border-radius:0 2px 2px 0}
+#rj-pages .rj-page-segment:only-child{border-radius:2px}
+#rj-pages .rj-page-segment:focus-visible{z-index:1;outline:2px solid currentColor;outline-offset:2px}
+#rj-pages .rj-page-note{font-size:.75rem;opacity:.72;margin:.35rem 0 0}
+

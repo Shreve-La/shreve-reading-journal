@@ -1,0 +1,379 @@
+{
+  "editions": {
+    "9780063252011": {
+      "author": "Barbara Kingsolver",
+      "color": "#cecab8",
+      "color_source": "sampled-cover",
+      "cover": "https://books.google.com/books/content?id=vy3rzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "page_count": 560,
+      "page_source": "https://books.google.com/books/about/Demon_Copperhead_Intl.html?id=vy3rzgEACAAJ",
+      "page_status": "verified",
+      "source_isbn": "9780063252011",
+      "title": "Demon Copperhead"
+    },
+    "9780140182750": {
+      "author": "James Baldwin",
+      "color": "#bbbbc4",
+      "color_source": "Micro.blog",
+      "cover": "https://covers.openlibrary.org/b/id/97232-L.jpg",
+      "page_count": 96,
+      "page_source": "https://www.lancaster-aspire.co.uk/product/9780140182750/fire-next-time-the-the-end",
+      "page_status": "verified",
+      "source_isbn": "9780140182750",
+      "title": "The Fire Next Time (Twentieth Century Classics)"
+    },
+    "9780141983752": {
+      "author": "Sven Beckert",
+      "color": "#a46443",
+      "color_source": "Micro.blog",
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1741848284i/224551667.jpg",
+      "page_count": 1344,
+      "page_source": "https://www.penguin.co.uk/books/295668/capitalism-by-beckert-sven/9780141983752",
+      "page_status": "verified",
+      "source_isbn": "9780141983752",
+      "title": "Capitalism: A Global History"
+    },
+    "9780316258777": {
+      "author": "Elin Hilderbrand",
+      "color": "#eef1f4",
+      "color_source": "sampled-cover",
+      "cover": "https://images.isbndb.com/covers/16070773482300.jpg",
+      "microblog_page_count": 367,
+      "page_count": 367,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9780316258777",
+      "title": "The Five-Star Weekend"
+    },
+    "9780345804341": {
+      "author": "Colson Whitehead",
+      "color": "#dc1505",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/2582723482311.jpg",
+      "page_count": 224,
+      "page_source": "https://www.penguinrandomhouse.com/books/223161/the-nickel-boys-winner-2020-pulitzer-prize-for-fiction-by-colson-whitehead/9780345804341/",
+      "page_status": "verified",
+      "source_isbn": "9780345804341",
+      "title": "The nickel boys: a novel"
+    },
+    "9780349117171": {
+      "author": "Tom Holland",
+      "color": "#27958e",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/11208113482688.jpg",
+      "microblog_page_count": 5,
+      "page_count": 448,
+      "page_source": "https://www.hodgesfiggis.ie/book/persian-fire/tom-holland/9780349117171",
+      "page_status": "verified",
+      "source_isbn": "9780349117171",
+      "title": "Persian Fire"
+    },
+    "9780385545150": {
+      "author": "Colson Whitehead",
+      "color": "#fcd307",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/6789753482325.jpg",
+      "page_count": 336,
+      "page_source": "https://penguinrandomhousehighereducation.com/book/?isbn=9780385545150",
+      "page_status": "verified",
+      "source_isbn": "9780385545150",
+      "title": "Crook manifesto: a novel"
+    },
+    "9780393867381": {
+      "author": "Lydia Millet",
+      "color": "#b34e54",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/5754693482328.jpg",
+      "page_count": 240,
+      "page_source": "https://wwnorton.co.uk/books/9780393867381-a-children-s-bible-bba3e263-5a3f-4080-86b7-22892d801873",
+      "page_status": "verified",
+      "source_isbn": "9780393867381",
+      "title": "A Children's Bible: A Novel"
+    },
+    "9780679723059": {
+      "author": "Raymond Carver",
+      "color": "#318c60",
+      "color_source": "Micro.blog",
+      "cover": "https://www.shreve.ca/uploads/2026/32451779.jpg",
+      "microblog_page_count": 176,
+      "page_count": 176,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9780679723059",
+      "title": "What We Talk About When We Talk About Love"
+    },
+    "9780679735694": {
+      "author": "Raymond Carver",
+      "color": "#343946",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/27773033482429.jpg",
+      "microblog_page_count": 272,
+      "page_count": 272,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "0679735690",
+      "title": "will you please be quiet please"
+    },
+    "9780735281837": {
+      "author": "Sally Rooney",
+      "color": "#0434de",
+      "color_source": "Micro.blog",
+      "cover": "https://books.google.com/books/content?id=adr3EAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "microblog_page_count": 448,
+      "page_count": 448,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9780735281837",
+      "title": "Intermezzo"
+    },
+    "9780743247542": {
+      "author": "Jeannette Walls",
+      "color": "#ebf1f7",
+      "color_source": "sampled-cover",
+      "cover": "https://books.google.com/books/content?id=V8kznwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "microblog_page_count": 304,
+      "page_count": 304,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9780743247542",
+      "title": "The Glass Castle"
+    },
+    "9780771047589": {
+      "author": "Terry Fallis",
+      "color": "#948978",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/14060913482462.jpg",
+      "microblog_page_count": 314,
+      "page_count": 314,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9780771047589",
+      "title": "The best laid plans"
+    },
+    "9780812998993": {
+      "author": "Ed Park",
+      "color": "#6992c4",
+      "color_source": "Micro.blog",
+      "cover": "https://www.shreve.ca/uploads/2026/220998994.jpg",
+      "microblog_page_count": 224,
+      "page_count": 224,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9780812998993",
+      "title": "An Oral History of Atlantis: Stories"
+    },
+    "9781250209238": {
+      "author": "Chris Frantz",
+      "color": "#e8483d",
+      "color_source": "Micro.blog",
+      "cover": "https://books.google.com/books/content?id=vcm3DwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "microblog_page_count": 320,
+      "page_count": 320,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9781250209238",
+      "title": "Remain in Love"
+    },
+    "9781250386335": {
+      "author": "Becky Chambers",
+      "color": "#e2a18b",
+      "color_source": "Micro.blog",
+      "cover": "https://books.google.com/books/content?id=8h8ZEQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "page_count": 304,
+      "page_source": "https://academic.macmillan.com/academictrade/9781250386335/monkandrobot/",
+      "page_status": "verified",
+      "source_isbn": "9781250386335",
+      "title": "Monk and Robot"
+    },
+    "9781324074410": {
+      "author": "Lydia Millet",
+      "color": "#aacca6",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/11428493482659.jpg",
+      "microblog_page_count": 256,
+      "page_count": 256,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9781324074410",
+      "title": "Atavists Stories"
+    },
+    "9781400077304": {
+      "author": "Ron Chernow",
+      "color": "#506b56",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/13141103482686.jpg",
+      "microblog_page_count": 832,
+      "page_count": 832,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "1400077303",
+      "title": "Titan"
+    },
+    "9781400225415": {
+      "author": "Joe Coulombe",
+      "color": "#c8646b",
+      "color_source": "Micro.blog",
+      "cover": "https://books.google.com/books/content?id=Q_cIEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "microblog_page_count": 272,
+      "page_count": 272,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9781400225415",
+      "title": "Becoming Trader Joe"
+    },
+    "9781472161468": {
+      "author": "John Fugelsang",
+      "color": "#ba0523",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/3752203482712.jpg",
+      "microblog_page_count": 304,
+      "page_count": 304,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9781472161468",
+      "title": "Separation of Church and Hate"
+    },
+    "9781590204597": {
+      "author": "Charles Portis",
+      "color": "#f4efd1",
+      "color_source": "Micro.blog",
+      "cover": "https://images.isbndb.com/covers/4580313482754.jpg",
+      "microblog_page_count": 240,
+      "page_count": 240,
+      "page_source": "Micro.blog",
+      "page_status": "reported",
+      "source_isbn": "9781590204597",
+      "title": "True Grit A Novel"
+    }
+  },
+  "last_successful_sync": "2026-12-28",
+  "reads": [
+    {
+      "finished_date": "2026-12-28",
+      "id": "38490324",
+      "isbn": "9780316258777",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-12-23",
+      "id": "38416944",
+      "isbn": "9780140182750",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-11-16",
+      "id": "37993097",
+      "isbn": "9780393867381",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-10-27",
+      "id": "37941510",
+      "isbn": "9780771047589",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-10-16",
+      "id": "37913815",
+      "isbn": "9780385545150",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-10-02",
+      "id": "37869760",
+      "isbn": "9780345804341",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-07-26",
+      "id": "37615541",
+      "isbn": "9780349117171",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-07-26",
+      "id": "19110048",
+      "isbn": "9780141983752",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-07-26",
+      "id": "19092195",
+      "isbn": "9780812998993",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-05-20",
+      "id": "10624609",
+      "isbn": "9781324074410",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-04-28",
+      "id": "228099",
+      "isbn": "9781590204597",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-04-07",
+      "id": "226905",
+      "isbn": "9781400077304",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-01-20",
+      "id": "219301",
+      "isbn": "9780679723059",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-01-06",
+      "id": "218304",
+      "isbn": "9781250386335",
+      "year": 2026
+    },
+    {
+      "finished_date": "2026-01-06",
+      "id": "218303",
+      "isbn": "9780679735694",
+      "year": 2026
+    },
+    {
+      "finished_date": "2025-11-19",
+      "id": "218311",
+      "isbn": "9780743247542",
+      "year": 2025
+    },
+    {
+      "finished_date": "2025-09-30",
+      "id": "3699171",
+      "isbn": "9781472161468",
+      "year": 2025
+    },
+    {
+      "finished_date": "2025-08-20",
+      "id": "218309",
+      "isbn": "9780063252011",
+      "year": 2025
+    },
+    {
+      "finished_date": "2025-03-02",
+      "id": "182958",
+      "isbn": "9781250209238",
+      "year": 2025
+    },
+    {
+      "finished_date": "2025-03-02",
+      "id": "182892",
+      "isbn": "9781400225415",
+      "year": 2025
+    },
+    {
+      "finished_date": "2025-01-15",
+      "id": "184089",
+      "isbn": "9780735281837",
+      "year": 2025
+    }
+  ],
+  "schema": 1
+}

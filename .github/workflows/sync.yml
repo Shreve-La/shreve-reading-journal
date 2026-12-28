@@ -1,0 +1,57 @@
+name: Synchronize reading journal
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'data/corrections.json'
+      - 'web/**'
+      - 'tests/**'
+      - '.github/workflows/sync.yml'
+concurrency:
+  group: reading-journal
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image sampler
+        run: python -m pip install "Pillow>=11,<13"
+      - name: Test known reading collection
+        run: |
+          python -m unittest discover -s tests
+          node tests/test_renderer.cjs
+      - name: Synchronize current published records
+        run: python scripts/sync_books.py
+      - name: Save data archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reading-history.json data/book-metadata.json web/reading-data.json
+          git diff --cached --quiet || git commit -m "Refresh reading journal data"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+  deploy:
+    needs: sync
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
