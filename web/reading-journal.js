@@ -152,7 +152,6 @@
         item.append(bar);
       }
       if(row.counted.length<row.books.length)item.append(element('p','rj-page-note',row.counted.length?row.counted.length+' of '+row.books.length+' books have page counts':'Page counts unavailable'));
-      else if(row.counted.some(b=>b.page_status==='conflict'))item.append(element('p','rj-page-note','Some edition page counts are awaiting verification.'));
       list.append(item);
     }
   }
@@ -188,7 +187,7 @@
     if(!url){if(!data)apply(null);return;}
     try{
       const signal=AbortSignal.timeout ? AbortSignal.timeout(4500) : undefined;
-      const response=await fetch(url,{signal,credentials:'omit'});
+      const response=await fetch(url,{signal,credentials:'omit',cache:'no-cache'});
       if(!response.ok)throw Error('Manifest unavailable');
       const manifest=await response.json();
       if(manifest?.schema!==1 || !Array.isArray(manifest.reads) || !manifest.editions)throw Error('Invalid manifest');
