@@ -29,9 +29,10 @@ The old inline page sources (books-i-read.md, page.template.md, build.py) are hi
 - [x] Test page integrated with published JS, CSS and JSON; 21 covers retained, 2026 defaults to 15 read, 2025 has 6 read, no Undated option.
 - [x] Publisher verification for five edition conflicts committed in 885e069; corrected archive totals: 2026 5,690 pages, 2025 2,208 pages; no conflicts in published manifest.
 - [x] Node 24-compatible official Actions upgraded in 9cc2282; run 52412282666 succeeded without dependency warnings.
-- [ ] Complete updated regression tests and verify CI.
-- [ ] Move conflict diagnostics out of public presentation, check cache handling and fallback.
-- [ ] Promote accepted test implementation to Recently Read and verify synchronization against production.
-- [ ] Retain legacy rollback material; bring local checkout up to date with remote main.
+- [x] Complete updated regression tests and verify CI (11 Python tests and renderer regression suite; run 52412908527).
+- [x] Move conflict diagnostics out of public presentation, revalidate cached metadata on load, and retain the last-good/local-data fallback (runs 52413356253 and 52413536842).
+- [x] Promote accepted test implementation to Recently Read and verify synchronization against production (run 52413885169: 21 dated records, 18 verified and 3 reported page counts, zero conflicts/unresolved).
+- [x] Retain legacy rollback material; confirmed books-i-read.md matches the previous production markup apart from editor whitespace.
+- [ ] Bring local checkout up to date with remote main (local network access was unavailable; no local changes made).
 
 This checkpoint records deployment state, not a permanent reading target. The dated baseline is for regression tests; new reading years and records are dynamic.
