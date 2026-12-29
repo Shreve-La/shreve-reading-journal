@@ -224,4 +224,12 @@ def main():
     save(d/"reading-history.json",history);save(d/"book-metadata.json",editions);save(args.output,manifest)
     print(f"{len(manifest['reads'])} dated records, {len(manifest['editions'])} current finished editions")
 
+    # Metadata review belongs in workflow logs, not the reading experience.
+    statuses=Counter(e.get("page_status", "unresolved") for e in manifest["editions"].values())
+    print("Page metadata status: " + json.dumps(dict(statuses), sort_keys=True))
+    for isbn, edition in sorted(manifest["editions"].items()):
+        if edition.get("page_status") in ("conflict", "unresolved"):
+            review={k:edition.get(k) for k in ("title", "page_status", "page_count", "microblog_page_count", "lookup_page_count", "page_source")}
+            print(f"Metadata review {isbn}: {json.dumps(review, ensure_ascii=False, sort_keys=True)}")
+
 if __name__=="__main__":main()
